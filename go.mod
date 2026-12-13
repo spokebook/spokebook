@@ -7,10 +7,10 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/muktihari/fit v0.28.7
 	github.com/pressly/goose/v3 v3.30.2
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/image v0.48.0
 	golang.org/x/text v0.44.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
